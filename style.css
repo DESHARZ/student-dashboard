@@ -1,0 +1,204 @@
+body {
+    background-color: #cccccccc;
+    margin: 0;
+}
+header {
+    background-color: #b9a05e;
+    padding: 15px;
+}
+.header-logo {
+    display: flex;
+    justify-content: flex-end;
+}
+.header-logo img {
+    display: flex;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+.dashboard {
+    background-color: white;
+    padding: 2px;
+    padding-left: 20px;
+}
+.basic-information {
+    margin: 20px;
+    background-color: white;
+    border-bottom: 1px solid #cccccccc;
+    padding-bottom: 40px;
+}
+.basic-information-head {
+    background-color: #b9a05e;
+}
+.basic-information-head h2 {
+    color: white;
+    padding: 10px;
+}
+.profile {
+    border-bottom: 1px solid #cccccccc;
+    margin-bottom: 0;
+}
+.profile img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    padding: 20px;
+}
+.details-container {
+    padding: 20px;
+    border-bottom: 1px solid #cccccccc;
+}
+.detail h4 {
+    font-weight: bold;
+    margin-bottom: 9px;
+}
+.detail p {
+    color: #b9a05e;
+    margin-top: 0;
+}
+.detail {
+    margin-bottom: 40px;
+}
+.academic-calendar {
+    display: inline-block;
+    background: rgb(54, 206, 130);
+    padding: 8px;
+    border-radius: 5px;
+    text-align: center;
+    color: white;
+    padding-left: 50px;
+    padding-right: 50px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    margin-left: 50px;
+    margin-right: 50px;
+    margin-bottom: 50px;
+    border-bottom: 1px solid #cccccccc;
+}
+.academic {
+    background: white;
+    margin: 16px;
+    padding-bottom: 40px;
+}
+.academic h2 {
+    background-color: #b9a05e;
+    padding: 10px;
+    margin-bottom: 37px;
+    color: white;
+}
+.academic-information {
+    margin: 30px;
+}
+.information-card h4 {
+    font-weight: bold;
+    margin-bottom: 9px;
+}
+.information-card p {
+    color: #b9a05e;
+    margin-top: 0;
+}
+.payment {
+    background-color: white;
+    margin: 16px;
+    margin-top: 0;
+    padding-bottom: 33px;
+}
+.payment h2 {
+    background-color: #b9a05e;
+    padding: 10px;
+    color: white;
+    margin-bottom: 37px;
+}
+.fee-payment-container {
+    margin: 20px;
+}
+.fee-balance h4 {
+    font-weight: bold;
+    padding: 0;
+    margin-bottom: 9px;
+}
+.fee-balance p {
+    color: #b9a05e;
+    margin-top: 0;
+}
+.make-payment {
+    display: inline-block;
+    background: rgb(54, 206, 130);
+    text-align: center;
+    padding: 10px;
+    margin-right: 50px;
+    margin-left: 50px;
+    display: flex;
+    justify-content: center;
+    border-radius: 8px;
+    color: white;
+    margin-bottom: 3px;
+}
+.already-paid {
+    margin-left: 50px;
+    color: lightskyblue;
+    margin-top: 0;
+}
+.documents {
+    background-color: white;
+    padding-bottom: 40px;
+    margin: 16px;
+}
+.documents h2 {
+    background-color: #b9a05e;
+    color: white;
+    margin-bottom: 37px;
+    padding: 10px;
+}
+table {
+    background-color: white;
+    margin: 40px;
+}
+th {
+    background-color: black;
+    color: white;
+    text-align: left;
+    padding: 8px;
+    border: 2px solid #ccc;
+    justify-content: space-between;
+}
+td {
+    padding: 16px;
+    border: 1px solid #eee;
+}
+.message {
+    color: #c9252b;
+    margin-left: 25px;
+}
+.links {
+    background-color: white;
+    margin: 16px;
+    padding-bottom: 60px;
+    margin-bottom: 40px;
+    border-bottom: 2px solid #ffffff;
+}
+.links h2 {
+    background-color: #b9a05e;
+    color: white;
+    padding: 10px;
+    margin-bottom: 40px;
+}
+.quick-links {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+.quick-links a {
+    text-decoration: none;
+    color: lightskyblue;
+    margin-bottom: 6px;
+    padding-left: 60px;
+}
+footer p {
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 16px;
+}
+footer span {
+    color: lightskyblue;
+}
