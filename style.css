@@ -6,6 +6,12 @@ header {
     background-color: #b9a05e;
     padding: 15px;
 }
+@media screen and (max-width: 600px) {
+    header {
+        position: sticky;
+        top; 0;
+    }
+}
 .header-logo {
     display: flex;
     justify-content: flex-end;
