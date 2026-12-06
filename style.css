@@ -204,6 +204,76 @@ td {
     margin-bottom: 6px;
     padding-left: 60px;
 }
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+.dashboard {
+    font-size: 22px;
+}
+.basic-information-head h2 {
+    font-size: 17px;
+    font-weight: bold;
+}
+.profile img {
+    width: 92px;
+    height: 92px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.detail h4,
+.information-card h4 {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 9px;
+}
+.detail p,
+.information-card p {
+    font-size: 12px;
+    font-weight: normal;
+    margin-top: 0;
+}
+.academic h2 {
+    font-size: 17px;
+}
+.documents h2 {
+    font-size: 17px;
+}
+th {
+    font-size: 16px;
+}
+td {
+    font-size: 13px;
+}
+.message {
+    font-size: 17px;
+}
+@media screen and (max-width: 600px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    .basic-information-head h2 {
+        font-size: 17px;
+    }
+
+    .detail h4,
+    .information-card h4 {
+        font-size: 14px;
+    }
+
+    .detail p,
+    .information-card p {
+        font-size: 12px;
+    }
+
+    .profile img {
+        width: 92px;
+        height: 92px;
+    }
+}
 footer p {
     display: flex;
     justify-content: flex-end;
